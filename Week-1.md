@@ -13,4 +13,4 @@ Erik Thomas: I downloaded the necessary software for our ec2
 
 Chris - Looked into the differences between ETL and ELT as well as learned SHELL Scripting for use in the ETL process. Also researched more on unit testing and integration testing through Spring Boot.
 
-Dannieeee: This weekend I reviewed some ExpressJs concepts to work on backend production & Tailwind integration for frontend work. I'm just going to familiarize myself with that a bit more. 
+Dannie: This weekend I reviewed some ExpressJs concepts to work on backend production & Tailwind integration for frontend work. I'm just going to familiarize myself with that a bit more. 
