@@ -17,7 +17,7 @@ Dannie: This weekend I reviewed some ExpressJS concepts to work on backend produ
 
 Michael: 
 
-#Tuesday
+# Tuesday
 
 Courtney: Yesterday, I configured project 3 to run on my environment and familiarized myself with the code a little. I also studied for the quiz. Today, I hope to get my portfolio out of the way so I can put more focus on the project. I am also going to refamiliarize myself with javascript and figure out what the provided JS is doing. Then, make a plan of waht all the new code is that I need to make.
 
